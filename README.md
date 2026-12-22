@@ -159,23 +159,92 @@ Statistics · Modelling
 <h2 align="center">🚀 FEATURED PROJECTS</h2>
 
 <p align="center">
-  <i>Turning analytical concepts into practical projects.</i>
+<i>Transforming raw data into actionable financial and business insights.</i>
 </p>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3>🚚 SCMS Supply Chain Analysis</h3>
+<h3>🏦 US Mortgage Credit Risk Analytics</h3>
 
-Exploratory analysis of supply chain delivery history.
+An end-to-end financial analytics project analyzing 148,670 US mortgage loan records to identify credit risk, default patterns and portfolio concentration.
 
 **Key areas:**
-- Delivery performance
-- Shipment delays
-- Country-wise analysis
+- Data cleaning and exploratory data analysis
+- Loan default and credit risk analysis
+- Borrower risk segmentation
+- Loan-to-Value (LTV) analysis
+- Debt-to-Income (DTI) analysis
+- Regional portfolio concentration
+- Risk benchmarking
+- Interactive Power BI dashboards
+
+**Key findings:**
+- $49.23 billion total loan portfolio
+- 24.64% overall default rate
+- 36,639 defaulted loan records
+
+**Tools:** Python · Pandas · NumPy · MySQL · Excel · Power BI · DAX
+
+<br/>
+
+<a href="https://github.com/shrutigore-ds/US-Mortgage-Credit-Risk-Analytics">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-6D28D9?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3>📈 Stock Risk & Return Analysis</h3>
+
+Financial data analysis project focused on evaluating historical stock performance, investment returns and market risk.
+
+**Key areas:**
+- Financial data preprocessing
+- Historical stock performance
+- Daily stock returns
+- Risk and volatility analysis
+- Risk-return relationship
+- Financial statistical analysis
+- Financial data visualization
+
+**Business objective:**
+
+Understand the relationship between investment risk and returns through quantitative financial analysis.
+
+**Tools:** Python · Pandas · NumPy · Matplotlib
+
+<br/>
+
+<a href="https://github.com/shrutigore-ds/stock-risk-return-analysis">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-6D28D9?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>🚚 SCMS Supply Chain Analysis</h3>
+
+Data analytics project focused on evaluating supply chain efficiency, logistics performance and operational costs.
+
+**Key areas:**
+- Data cleaning and preprocessing
+- Exploratory data analysis
+- Shipment and delivery performance
+- Delivery delay analysis
+- Country-wise shipment analysis
 - Vendor reliability
 - Freight expenditure
+- Operational performance visualization
+
+**Business objective:**
+
+Identify operational inefficiencies and generate insights to support supply chain decision-making.
 
 **Tools:** Python · Pandas · NumPy · Matplotlib · Seaborn · Jupyter
 
@@ -186,68 +255,31 @@ Exploratory analysis of supply chain delivery history.
 </a>
 
 </td>
+
 <td width="50%" valign="top">
 
-<h3>📈 Stock Market Analysis</h3>
+<h3>📊 Apple Stock Market Analysis</h3>
 
-Exploring financial market data and analytical techniques.
+Exploratory financial data analysis of Apple's historical stock market data to understand price movements and market performance.
 
-**Areas of exploration:**
-- Price movements
-- Returns
-- Risk and volatility
-- Market trends
+**Key areas:**
+- Historical stock price analysis
+- Financial data preprocessing
+- Stock price movements
+- Market trend analysis
+- Historical stock performance
+- Descriptive statistical analysis
+- Financial data visualization
+
+**Business objective:**
+
+Explore historical financial market behaviour and develop practical financial analytical skills.
 
 **Tools:** Python · Pandas · NumPy · Matplotlib
 
 <br/>
 
-<a href="YOUR_STOCK_MARKET_REPOSITORY_URL">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-6D28D9?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3>👥 Customer Churn Analysis</h3>
-
-Understanding customer behaviour and retention.
-
-**Areas of exploration:**
-- Customer segmentation
-- Churn patterns
-- Retention
-- Customer value
-
-**Tools:** Python · SQL · Pandas · Power BI
-
-<br/>
-
-<a href="YOUR_CUSTOMER_CHURN_REPOSITORY_URL">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-6D28D9?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>💹 Portfolio Optimization</h3>
-
-Exploring financial portfolio construction and optimization.
-
-**Areas of exploration:**
-- Asset returns
-- Risk and return
-- Portfolio performance
-- Diversification
-
-**Tools:** Python · Pandas · NumPy · Statistics
-
-<br/>
-
-<a href="YOUR_PORTFOLIO_REPOSITORY_URL">
+<a href="https://github.com/shrutigore-ds/apple-stock-market-analysis">
 <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-6D28D9?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -256,9 +288,8 @@ Exploring financial portfolio construction and optimization.
 </table>
 
 <p align="center">
-<i>More projects coming soon...</i>
+<i>Continuously building projects at the intersection of Finance, Data Science and Business Analytics.</i>
 </p>
-
 <!-- =============== LEARNING JOURNEY =============== -->
 
 <h2 align="center">🧭 MY LEARNING JOURNEY</h2>
